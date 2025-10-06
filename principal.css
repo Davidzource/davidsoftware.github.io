@@ -1,0 +1,216 @@
+/* ===================== HEADER ===================== */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background-color: #c14e28;
+  color: white;
+}
+
+/* Logo de la empresa */
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 32px; /* Separación precisa entre logo y h1 */
+}
+
+#logo {
+  height: 100px;
+  width: auto;
+  max-width: 150px;
+  object-fit: contain;
+  display: block;
+  border: 2px solid #c14e28;
+  border-radius: 8px;
+  padding: 4px;
+  background: #ffffff;
+}
+
+/* Título principal */
+header h1 {
+  font-size: 2.5rem; /* Tamaño grande */
+  font-weight: bold; /* Negrita */
+  color: #fff; /* Blanco */
+  margin: 0; /* Sin margen extra */
+  line-height: 1; /* Altura de línea ajustada */
+  letter-spacing: 1px; /* Espaciado entre letras */
+}
+
+/* BARRA DE NAVEGACIÓN */
+.barra-navegacion {
+  display: flex;
+  justify-content: flex-end;
+  background-color: transparent;
+  padding: 10px 0;
+}
+
+.barra-navegacion ul {
+  list-style: none;
+  padding: 7px;
+  margin: 5px 0;
+  display: flex;
+  gap: 20px;
+}
+
+.barra-navegacion a {
+  text-decoration: none;
+  color: #333;
+  padding: 10px 6px;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+
+.barra-navegacion a:hover {
+  background-color: #c14e28;
+  color: #fff;
+}
+
+/* ===================== SECCIONES GENERALES ===================== */
+.contenido-principal{
+    padding: 20px; /* Espaciado interno */
+    background: #f9f9f9; /* Fondo gris claro */
+    border: 2px solid #eee; /* Borde gris claro */
+    border-radius: 12px; /* Bordes redondeados */
+}
+
+.contenido-principal h2 {
+    text-align: center; /* Centra el título */
+    color: #c14e28; /* Color institucional */
+    margin-bottom: 10px; /* Espacio debajo del título */
+    font-size: 1.5rem; /* Tamaño grande */
+    letter-spacing: 1px; /* Espaciado entre letras */
+}
+
+.contenido-principal p {
+    text-align: center;
+    color: #333; 
+    margin-bottom: 20px; 
+    font-size: 1rem; 
+    letter-spacing: 0.5px;
+}
+
+.contenido-principal button {
+    display: block; /* Botón como bloque */
+    margin: 0 auto; /* Centra el botón */
+    padding: 10px 20px; /* Espaciado interno */
+    background-color: #c14e28; /* Color de fondo */
+    color: #fff; /* Color de texto */
+    border: none; /* Sin borde */
+    border-radius: 6px; /* Bordes redondeados */
+    cursor: pointer; /* Cursor de mano */
+    font-size: 1rem; /* Tamaño de fuente */
+    transition: background-color 0.3s;
+}
+
+section {
+  background: #fff; /* Fondo blanco para destacar */
+  border: 2px solid #e0e0e0; /* Borde gris claro */
+  border-radius: 12px; /* Bordes redondeados */
+  margin: 32px 0; /* Separación vertical entre secciones */
+  padding: 32px; /* Espaciado interno amplio */
+  box-shadow: 0 2px 8px #0001; /* Sombra suave */
+}
+
+/* Títulos de sección */
+section h2, section h3 {
+  font-size: 1rem; /* Tamaño grande para títulos */
+  color: #c14e28; /* Color institucional */
+  margin-top: 0; /* Sin margen superior */
+  margin-bottom: 16px; /* Espacio debajo del título */
+  text-align: center; /* Centra el título */
+  letter-spacing: 1px; /* Espaciado entre letras */
+}
+
+.titulo-seccion {
+  text-align: center; /* Centra el título */
+  margin-bottom: 16px; /* Espacio debajo del título */
+  color: #c14e28; /* Color institucional */
+}
+
+/* ===================== CURSOS DESTACADOS ===================== */
+
+
+.cursos-destacados {
+  display: grid; /* Grid para simetría */
+  grid-template-columns: repeat(3, 1fr); /* 3 columnas iguales */
+  gap: 32px; /* Espacio entre cursos */
+  margin-top: 24px;
+}
+
+.curso {
+  background: #f8f8f8; /* Fondo claro */
+  border-radius: 8px; /* Bordes redondeados */
+  padding: 20px; /* Espaciado interno */
+  display: flex; /* Flex para centrar contenido */
+  flex-direction: column; /* Apila verticalmente */
+  align-items: center; /* Centra contenido */
+  box-shadow: 0 1px 4px #0001; /* Sombra suave */
+  background-image: url('recursos_visuales/banner6.jpg');
+}
+
+.imagen-curso {
+  width: 80%; /* Ancho fijo */
+  height: 80px; /* Alto fijo */
+  object-fit: contain; /* Ajusta imagen */
+  margin-bottom: 12px; /* Espacio abajo */
+}
+
+.curso h3 {
+  font-size: 1.2rem; /* Tamaño de subtítulo */
+  margin: 8px 0 4px 0;
+  color: #c14e28;
+}
+
+.curso p {
+  font-size: 1rem; /* Tamaño de párrafo */
+  color: #333;
+  text-align: center;
+  margin: 0;
+}
+
+/* ===================== PROFESORES ===================== */
+.profesores {
+  display: grid; /* Grid para simetría */
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  margin-top: 24px;
+}
+
+.instructor {
+  background-image: url('recursos_visuales/banner6.jpg');
+  border-radius: 8px; /* Bordes redondeados */
+  padding: 20px; /* Espaciado interno */
+  display: flex; /* Flex para centrar contenido */
+  flex-direction: column; /* Apila verticalmente */
+  align-items: center; /* Centra contenido */
+}
+
+.foto-instructor {
+  width: 70px; /* Ancho fijo */
+  height: 70px; /* Alto fijo */
+  object-fit: cover; /* Recorta imagen */
+  border-radius: 50%; /* Imagen circular */
+  margin-bottom: 12px; /* Espacio abajo */
+}
+
+.instructor h3 {
+  font-size: 1.1rem; /* Tamaño de subtítulo */
+  margin: 8px 0 4px 0;
+  color: #1976d2;
+}
+
+.instructor p {
+  font-size: 1rem; /* Tamaño de párrafo */
+  color: #333;
+  text-align: center;
+  margin: 0;
+}
+
+/* ===================== GENERAL ===================== */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #fafafa;
+  color: #222;
+}

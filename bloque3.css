@@ -1,0 +1,37 @@
+.programas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 32px; 
+  margin-top: 24px;
+}
+
+.programa {
+  background: #f8f8f8;
+  border-radius: 8px; 
+  padding: 20px; 
+  display: flex; 
+  flex-direction: column; 
+  align-items: center; 
+  box-shadow: 0 1px 4px #0001; 
+  background-image: url('recursos_visuales/banner6.jpg');
+}
+
+.banner-programa {
+  width: 80%;
+  height: 80px; 
+  object-fit: contain;
+  margin-bottom: 12px; 
+}
+
+.programa h3 {
+  font-size: 1.2rem;
+  margin: 8px 0 4px 0;
+  color: #c14e28;
+}
+
+.programa  p {
+  font-size: 1rem; 
+  color: #333;
+  text-align: center;
+  margin: 0;
+}
